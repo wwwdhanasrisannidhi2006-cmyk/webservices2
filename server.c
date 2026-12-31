@@ -1,2 +1,2 @@
-Docker file
+Dockerfile
 server.c
