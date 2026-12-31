@@ -18,6 +18,7 @@ int main() {
     a.sin_addr.s_addr = INADDR_ANY;
 
     bind(s, (struct sockaddr*)&a, sizeof(a));
+    
     listen(s, 5);
 
     printf("Server running...\n");
